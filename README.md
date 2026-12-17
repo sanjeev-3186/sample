@@ -207,7 +207,7 @@ footer {
 
 <div class="hero" id="home">
     <div class="hero-content">
-        <h1>R15 V4</h1>
+        <h1>R15 V3 S</h1>
         <h2>Rule The Roads</h2>
         <p>
             Experience the power of racing DNA.
