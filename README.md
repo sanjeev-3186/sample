@@ -449,6 +449,7 @@ footer span { color: #1689ff; }
         <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 2">
         <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 3">
         <img src="https://images.unsplash.com/photo-1558980394-0c7e2b3b3d6e?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 4">
+        <img src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 5">
         <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 6">
         <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 7">
         <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=700&q=85" alt="Motorcycle gallery 8">
