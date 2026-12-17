@@ -382,16 +382,6 @@ footer span { color: #1689ff; }
         </div>
 
         <div class="bike-card">
-            <img src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&w=800&q=85" alt="BMW motorcycle">
-            <div class="bike-info">
-                <h3>BMW R 12</h3>
-                <p>Classic roadster styling with modern engineering.</p>
-                <div class="price">Price on enquiry</div>
-                <a href="#testdrive" class="btn">Book Test Ride</a>
-            </div>
-        </div>
-
-        <div class="bike-card">
             <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=85" alt="BMW road motorcycle">
             <div class="bike-info">
                 <h3>BMW S 1000 R</h3>
